@@ -1,0 +1,101 @@
+user_id,user_name,user_age,type_of_plan,subscription_state,country,year_of_subscription,last_login,total_hours_watched,favorite_genre
+1,Elizabeth Baker,26,Basic,Cancelled,Canada,2025,2024-01-27,345,Biography
+2,Michael Lopez,43,Basic,Inactive,Brazil,2024,2024-09-06,456,Animation
+3,Christopher Lewis,64,Annual Standard,Cancelled,Chile,2021,2022-05-31,153,Drama
+4,Patricia Smith,18,Annual Basic,Inactive,India,2024,2023-07-05,336,Sci-Fi
+5,Alexander Harris,62,Student,Suspended,Argentina,2019,2024-06-01,214,Thriller
+6,Laura Allen,54,Annual Basic,Suspended,Germany,2019,2025-08-10,278,War
+7,Carol Moore,28,Annual Standard,Inactive,Egypt,2025,2023-12-18,420,Documentary
+8,Ruth Scott,27,Free Trial,Inactive,Egypt,2025,2024-07-13,94,Sport
+9,Linda Allen,60,Annual Premium,Pending,Poland,2025,2025-02-02,324,Historical
+10,Laura Campbell,51,Free Trial,Active,South Korea,2022,2025-08-09,390,Horror
+11,Helen Flores,48,Annual Basic,Inactive,India,2024,2024-05-26,182,Mystery
+12,Elizabeth Scott,23,Annual Basic,Inactive,Japan,2025,2023-06-03,239,Animation
+13,Ronald Jones,44,Student,Pending,India,2025,2025-02-14,219,Action
+14,Lisa Mitchell,52,Basic,Suspended,Canada,2023,2025-06-02,429,Adventure
+15,Alexander Campbell,45,Annual Basic,Inactive,Egypt,2024,2023-01-01,262,Biography
+16,Kenneth Allen,65,Premium,Active,Brazil,2019,2025-07-12,29,Family
+17,Thomas Torres,18,Standard,Suspended,Canada,2021,2025-05-15,380,Thriller
+18,Ronald Green,40,Annual Standard,Active,Spain,2025,2024-11-12,195,Adventure
+19,James Miller,28,Basic,Suspended,Norway,2022,2025-07-04,288,War
+20,Nancy Hernandez,59,Free Trial,Active,Argentina,2025,2024-08-10,192,Action
+21,Lisa Thomas,35,Annual Standard,Active,India,2023,2024-09-07,93,Romance
+22,Thomas Williams,19,Family,Cancelled,Netherlands,2022,2022-05-09,87,Adventure
+23,Betty Jones,29,VIP,Suspended,Canada,2023,2024-09-05,96,Biography
+24,Edward Smith,51,Student,Active,Australia,2021,2024-05-23,470,Romance
+25,Jennifer Lee,48,Standard,Pending,USA,2019,2024-01-16,46,Adventure
+26,Susan Miller,69,Premium,Pending,Sweden,2021,2024-09-27,68,Crime
+27,Helen Moore,47,Premium,Pending,Russia,2024,2023-08-06,466,Animation
+28,Robert Ramirez,28,Annual Basic,Active,UK,2020,2024-01-31,293,Animation
+29,Sarah Lee,70,Annual Standard,Pending,Norway,2022,2024-08-23,249,Crime
+30,Betty Gonzalez,49,Annual Basic,Cancelled,Egypt,2022,2023-05-06,123,Comedy
+31,Jessica Young,33,Premium,Suspended,Brazil,2022,2024-05-31,428,Musical
+32,Betty Lewis,29,Standard,Pending,UAE,2024,2024-07-27,457,Family
+33,Patricia Baker,69,Annual Basic,Inactive,Israel,2022,2023-10-13,166,Biography
+34,Thomas Scott,63,VIP,Suspended,South Korea,2021,2025-03-14,463,Action
+35,Mary Johnson,26,Annual Premium,Suspended,Nigeria,2025,2023-06-22,348,Drama
+36,Sarah Perez,69,Premium,Pending,Spain,2021,2024-08-17,307,Sport
+37,Anthony Scott,57,Premium,Inactive,Singapore,2022,2023-07-01,429,Fantasy
+38,Mark Nelson,31,Annual Premium,Cancelled,USA,2021,2022-10-10,129,Documentary
+39,Richard Rivera,63,Annual Standard,Suspended,India,2019,2024-05-23,103,Sci-Fi
+40,Michael Wilson,49,Premium,Active,Argentina,2019,2024-10-28,242,Thriller
+41,Jennifer Scott,47,Annual Standard,Pending,Japan,2022,2024-12-18,206,Biography
+42,Karen Flores,21,Annual Basic,Active,Egypt,2023,2025-05-20,252,Documentary
+43,Barbara Mitchell,57,VIP,Pending,Russia,2022,2023-07-03,269,Crime
+44,Andrew Hernandez,55,Basic,Pending,Singapore,2019,2024-06-24,143,Biography
+45,Alexander Thompson,24,Annual Standard,Inactive,Nigeria,2021,2024-02-09,344,Drama
+46,William Walker,33,Family,Active,Nigeria,2021,2024-01-11,102,Western
+47,Laura Gonzalez,24,Student,Inactive,Japan,2025,2024-05-16,253,Fantasy
+48,Sarah Jones,36,VIP,Inactive,Japan,2024,2024-05-29,287,Biography
+49,William Hill,42,Annual Premium,Inactive,Mexico,2022,2024-08-02,455,Biography
+50,Helen Robinson,19,Annual Premium,Suspended,Australia,2024,2024-06-20,260,Biography
+51,James Gonzalez,25,Annual Premium,Inactive,Argentina,2024,2024-01-09,47,Sport
+52,Mary Thompson,53,Standard,Suspended,Italy,2025,2024-09-07,346,Crime
+53,Christopher Hall,61,Family,Inactive,Poland,2024,2024-09-05,81,Horror
+54,Thomas Jackson,20,Annual Basic,Cancelled,Israel,2020,2023-05-11,288,Musical
+55,Patricia Smith,36,Annual Basic,Inactive,Turkey,2023,2024-10-22,79,Comedy
+56,Christopher Taylor,28,Student,Active,Israel,2019,2025-01-31,63,Adventure
+57,Elizabeth Clark,18,Annual Premium,Pending,South Korea,2020,2024-11-12,150,Mystery
+58,Ronald Clark,20,Free Trial,Cancelled,Russia,2025,2022-07-24,109,Western
+59,Andrew Nguyen,40,Annual Premium,Inactive,Nigeria,2019,2023-12-26,177,Action
+60,Thomas Allen,48,Premium,Pending,Norway,2019,2025-08-07,373,Family
+61,Michael Nguyen,62,VIP,Pending,Russia,2019,2025-03-15,264,Biography
+62,Nancy Wilson,68,Basic,Suspended,Mexico,2022,2023-12-29,389,Historical
+63,Sarah Mitchell,23,Standard,Inactive,Chile,2021,2023-08-06,413,Animation
+64,Ronald Moore,43,Annual Basic,Pending,Japan,2022,2023-07-16,216,Sport
+65,Patricia Lee,25,Basic,Suspended,Canada,2020,2024-12-12,148,Adventure
+66,Sharon Nguyen,23,Basic,Suspended,Egypt,2019,2024-05-04,493,Sport
+67,Ruth Jackson,56,VIP,Pending,UK,2025,2025-05-29,70,Action
+68,Barbara Hill,61,Student,Cancelled,Sweden,2021,2023-02-06,35,Horror
+69,Christopher Jones,48,Annual Premium,Active,France,2020,2024-08-26,497,Horror
+70,Charles Moore,60,Standard,Suspended,USA,2023,2025-07-18,247,Animation
+71,Thomas Anderson,63,Premium,Active,Germany,2024,2024-04-19,434,Romance
+72,Susan Baker,20,Free Trial,Inactive,USA,2024,2024-12-17,215,Comedy
+73,Donald White,62,Standard,Active,India,2024,2024-01-31,429,Documentary
+74,Mark Mitchell,60,Annual Basic,Pending,Poland,2024,2024-05-18,289,Horror
+75,Sandra Anderson,43,Annual Standard,Active,France,2020,2025-04-11,257,Western
+76,James Harris,56,Free Trial,Inactive,UAE,2024,2023-12-12,68,Thriller
+77,Anthony Miller,45,Student,Cancelled,China,2023,2024-02-13,131,Comedy
+78,Daniel Young,64,Free Trial,Cancelled,Sweden,2020,2022-03-27,460,Musical
+79,Sarah Scott,50,VIP,Cancelled,Japan,2022,2023-09-22,27,War
+80,Mark Torres,55,Premium,Suspended,Australia,2024,2023-08-30,314,Biography
+81,Robert King,54,Free Trial,Active,South Korea,2022,2024-04-04,283,Thriller
+82,Christopher Martinez,30,Premium,Suspended,Mexico,2024,2023-07-18,193,Documentary
+83,Karen Allen,52,Annual Premium,Active,Sweden,2025,2025-04-21,484,Comedy
+84,Linda Walker,70,Annual Premium,Cancelled,Nigeria,2022,2023-10-15,341,Horror
+85,Carol Hall,59,Premium,Pending,Japan,2022,2025-07-29,59,Musical
+86,Karen Adams,52,Free Trial,Pending,USA,2023,2025-01-03,12,Crime
+87,Mark Thomas,60,Annual Premium,Cancelled,India,2021,2022-02-15,382,Documentary
+88,Paul Jones,30,Annual Standard,Cancelled,Argentina,2025,2023-03-28,375,Western
+89,Carol Scott,38,Family,Pending,Egypt,2021,2025-07-12,43,Adventure
+90,Jessica Robinson,66,Free Trial,Inactive,South Africa,2019,2023-06-09,185,Biography
+91,Michelle Lewis,44,Family,Cancelled,UAE,2025,2022-04-18,297,Biography
+92,Elizabeth Wright,29,VIP,Suspended,Mexico,2022,2025-02-14,172,Romance
+93,Alexander Ramirez,35,Free Trial,Active,Netherlands,2025,2024-03-29,183,Romance
+94,Donna Wright,22,Family,Inactive,Netherlands,2019,2023-07-30,428,War
+95,Steven Mitchell,30,Free Trial,Active,Sweden,2019,2025-07-28,437,Action
+96,Patricia Smith,31,Standard,Cancelled,Turkey,2022,2022-05-28,428,Western
+97,Sandra Torres,63,Free Trial,Pending,Mexico,2021,2024-12-17,174,Family
+98,Alexander Garcia,35,Free Trial,Pending,Russia,2025,2025-01-06,416,Biography
+99,Christopher Williams,22,Annual Standard,Cancelled,South Korea,2025,2022-05-03,408,Sci-Fi
+100,John Williams,51,Annual Basic,Active,Netherlands,2025,2024-01-13,227,Sci-Fi
